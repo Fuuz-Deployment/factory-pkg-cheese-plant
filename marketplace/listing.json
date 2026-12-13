@@ -11,14 +11,14 @@
       "alt": "Factory Sim Cheese Plant Package: the Fuuz package for the Cheese plant (ControlLogix EtherNet/IP) simulator"
     },
     "description": [
-      "Part 2 of 2. This Fuuz package connects your tenant to the Cheese plant (ControlLogix EtherNet/IP) simulator, which is Part 1 (the Factory Sim Cheese Plant listing) and runs in Docker on your own computer. It adds 1 device, 18 device subscriptions, 3 data flows and 1 screen, bound to the device gateway the Factory Simulation Suite installs and pairs as sims-gateway.",
+      "Part 2 of 2. This Fuuz package connects your tenant to the Cheese plant (ControlLogix EtherNet/IP) simulator, which is Part 1 (the Factory Sim Cheese Plant listing) and runs in Docker on your own computer. It adds 1 device, 4 data flows and 1 screen, bound to the device gateway the Factory Simulation Suite installs and pairs as sims-gateway.",
       "The simulator: a cheese make room run by one ControlLogix. Use it for a whole process behind one Rockwell controller, with alarms to notify on. Bootcamp course 8.",
       "Order of install: the Factory Simulation Suite once (installer, launch panel, gateway), then the simulator from the launch panel, pair the gateway with your tenant once, then this package into the same tenant."
     ],
     "highlights": [
       {
         "title": "Ready-made devices on sims-gateway",
-        "body": "1 device, 18 device subscriptions, 3 data flows and 1 screen, already pointed at the simulator's ports on the suite's device gateway."
+        "body": "1 device, 4 data flows and 1 screen, already pointed at the simulator's ports on the suite's device gateway."
       },
       {
         "title": "A live dashboard",
@@ -64,7 +64,7 @@
         "image": ""
       },
       {
-        "text": "Install this package (Plant Sim Cheese Plant@1.1.2.fuuz) into the same tenant.",
+        "text": "Install this package (Plant Sim Cheese Plant@1.1.3.fuuz) into the same tenant.",
         "image": ""
       },
       {
